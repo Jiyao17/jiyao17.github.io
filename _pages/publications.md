@@ -25,6 +25,11 @@ All copyrights may be reserved by publishers.
 
 # 2026  
 
+Dual-Cache Latent Space Communication between Heterogeneous Language Models  
+**Jiyao Liu**, Qi Zhang, Yaoyi Jia, Ziwen Kan, and Song Wang.  
+Forty-First AAAI Conference on Artificial Intelligence (AAAI-27)  
+[Paper](/files/papers/2026/xkv.pdf){:target="_blank"} [Code](https://github.com/Jiyao17/EchoInYourWords){:target="_blank"}  
+
 
 Handling Qubit Allocation and Topology Design at Scale for Distributed Quantum Computing  
 **Jiyao Liu**, Lei Fan, Yuanxiong Guo, Zhu Han, and Yu Wang.  
